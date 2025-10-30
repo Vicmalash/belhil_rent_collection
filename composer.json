@@ -1,0 +1,17 @@
+{
+    "name": "victormalanga/belhil_rent_collection",
+    "autoload": {
+        "psr-4": {
+            "Victormalanga\\BelhilRentCollection\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Vicmalash",
+            "email": "malangavic@yahoo.com"
+        }
+    ],
+    "require": {
+        "dompdf/dompdf": "^3.1"
+    }
+}
